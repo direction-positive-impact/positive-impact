@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Positive Impact</title>
+  <meta name="description" content="Contactez Positive Impact pour discuter de la façon dont nous pouvons aider votre organisation à créer un changement significatif grâce à des solutions innovantes.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .contact-wrapper {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+    .contact-info-side {
+      flex: 1 1 350px;
+    }
+    .contact-form-side {
+      flex: 1 1 350px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 992px) {
+      .contact-wrapper {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="../images/logo/logo.png" alt="Logo Positive Impact">
+        </a>
+      </div>
+      <nav class="main-nav">
+        <div class="mobile-menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À Propos</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="equipe.html">Notre Équipe</a></li>
+          <li><a href="ref.html">Nos références</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="language-switcher">
+        <a href="../en/contact.html">EN</a>
+        <a href="#" class="active">FR</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero service-hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Contactez-Nous</h1>
+        <p>Prenez contact pour discuter de la façon dont nous pouvons aider votre organisation à créer un impact positif</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Prenez Contact</h2>
+        <div class="section-divider"></div>
+        <p>Nous sommes là pour répondre à vos questions et discuter de la façon dont nos services peuvent aider votre organisation. Contactez-nous par l'un des canaux suivants ou utilisez le formulaire ci-dessous.</p>
+      </div>
+      
+      <div class="contact-wrapper">
+        <!-- Informations de Contact -->
+        <div class="contact-info-side">
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <h3>Visitez-Nous</h3>
+              <p>Siège a la rue de 50 mètres<br>BP : 969</p>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <h3>Appelez-Nous</h3>
+              <p>(+235) 61 60 00 14 / 99 90 02 31 / 66 21 79 62</p><br>Lundi-Vendredi, 9h-18h
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <h3>Envoyez-Nous un Email</h3>
+              <p>direction@pimpact.net<br>Nous répondons sous 24 heures</p>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon"><i class="fas fa-globe"></i></div>
+              <h3>Suivez-Nous</h3>
+              <div class="social-icons-contact">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulaire -->
+        <div class="contact-form-side">
+          <form id="contact-form" class="contact-form" action="#" method="POST">
+            <input type="hidden" name="recipient" value="direction@pimpact.net">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nom Complet *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Adresse Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Numéro de Téléphone</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              <div class="form-group">
+                <label for="company">Nom de l'Entreprise</label>
+                <input type="text" id="company" name="company">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet *</label>
+              <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <div class="form-group checkbox-group">
+              <input type="checkbox" id="privacy-policy" name="privacy-policy" required>
+              <label for="privacy-policy">J'accepte la politique de confidentialité et consens au traitement de mes données.</label>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+            </div>
+            <div id="form-response" class="form-response"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section full-width">
+    <div class="section-header">
+      <h2>Notre Emplacement</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="map-container">
+      
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d243.78900104479794!2d15.0577232!3d12.1378576!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x111963003bbd637d%3A0xb10e7a8f70b5d372!2sPositive%20Impact!5e0!3m2!1sfr!2snl!4v1752570858603!5m2!1sfr!2snl" 
+        width="100%" 
+        height="500" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <!-- <section class="cta">
+    <div class="container">
+      <h2>Prêt à Créer un Impact Positif?</h2>
+      <p>Contactez-nous aujourd'hui pour discuter de la façon dont nous pouvons aider votre organisation à atteindre ses objectifs.</p>
+      <a href="#contact-form" class="btn btn-primary">Contactez-Nous</a>
+    </div>
+  </section> -->
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="../images/logo/logo1.png" alt="Logo Positive Impact">
+          <p>Créer un changement significatif grâce à des solutions innovantes et des partenariats stratégiques.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h3>Liens Rapides</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À Propos</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="equipe.html">Notre Équipe</a></li>
+            <li><a href="ref.html">Nos Références</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-services">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="services.html#strategic-consulting">Conseil en Management</a></li>
+            <li><a href="call-center-bpo.html">Gestion de Projets</a></li>
+            <li><a href="services.html#digital-transformation">Assistance Fiscale & Comptable</a></li>
+            <li><a href="services.html#business-development">Ressources Humaines & Formations</a></li>
+            <li><a href="services.html#talent-development">Technologies de l'Information</a></li>
+            <li><a href="services.html#digital-transformation">Marketing Digital</a></li>
+            <li><a href="services.html#business-development">Prestation de services</a></li>
+            <li><a href="services.html#talent-development">Autres...</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contactez-Nous</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Siège a la rue de 50 mètres</p>
+          <p><i class="fas fa-phone"></i> (+235) 61 60 00 14 / 99 90 02 31 / 66 21 79 62</p>
+          <p><i class="fas fa-envelope"></i> direction@pimpact.net</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2023 Positive Impact. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/contact-form.js"></script>
+</body>
+</html>
